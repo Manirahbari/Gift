@@ -1,14 +1,20 @@
 {
-  "active": true,
+  "id": "autumn-leaves-2026",
   "reward_name": {
-    "fa": "جایزه NFT فصل اول",
-    "en": "Season 1 NFT Reward"
+    "fa": "NFT برگ‌های پاییزی",
+    "en": "Autumn Leaves NFT"
   },
   "description": {
     "fa": "شرایط دریافت NFT پاییزی: زیرمجموعه لازم نیست، رکورد ۳۰۰. امتیاز و شرط دیگری نیاز نیست.",
     "en": "Autumn NFT reward requirements: No referrals needed, record 300. No score or other requirements."
   },
+  "active": true,
   "requirements": {
-    "best": 300
+    "referrals": 0,
+    "score": 0,
+    "best": 300,
+    "eggs": 0,
+    "games": 0,
+    "skins": []
   }
 }
