@@ -1,0 +1,14 @@
+{
+  "active": true,
+  "reward_name": {
+    "fa": "جایزه NFT فصل اول",
+    "en": "Season 1 NFT Reward"
+  },
+  "description": {
+    "fa": "شرایط دریافت NFT پاییزی: زیرمجموعه لازم نیست، رکورد ۳۰۰. امتیاز و شرط دیگری نیاز نیست.",
+    "en": "Autumn NFT reward requirements: No referrals needed, record 300. No score or other requirements."
+  },
+  "requirements": {
+    "best": 300
+  }
+}
